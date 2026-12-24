@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Queue Management | CareSync</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #0b1214;
+            color: white;
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+            background: #2d4d4e;
+            padding: 55px 40px;
+            border-radius: 20px;
+            border: 1px solid #42cfc0;
+        }
+
+        .icon {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .badge {
+            color: #42cfc0;
+            border: 1px solid #42cfc0;
+            padding: 8px 18px;
+            border-radius: 20px;
+            font-size: 12px;
+            letter-spacing: 2px;
+            font-weight: bold;
+        }
+
+        h1 {
+            color: #42cfc0;
+            margin: 25px 0 15px;
+            font-size: 32px;
+        }
+
+        p {
+            color: #d0e0dd;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        a {
+            display: inline-block;
+            text-decoration: none;
+            background: #168f88;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+        }
+
+        a:hover {
+            background: #20b5a8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="icon">⏳</div>
+
+        <span class="badge">COMING SOON</span>
+
+        <h1>Queue Management</h1>
+
+        <p>
+            We're working on making your healthcare experience
+            smoother and more convenient!
+
+            Soon, you will be able to track your appointment
+            tokens and monitor waiting times in real time.
+        </p>
+
+        <a href="{{ url_for('dashboard_page') }}">Return Home
+           
+        </a>
+
+    </div>
+
+</body>
+</html>

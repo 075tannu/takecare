@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width initial-scale=1.0">
+        <title>BMI Calculator</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/bmi.css') }}">
+    </head>
+    <body>
+        <div class="bmi">
+            <!--left-->
+            <div class="calc">
+                <div>
+                <h1>BMI Calculator</h1>
+                <p>Know your numbers, understand your health.</p>
+                </div>
+                <div class="entry">
+                
+                    <label>Weight(in kg)</label>
+                    
+                    <input type="number" id="weight" pattern="{1,500}" placeholder="Enter the weight"/>
+                
+                
+                    <label>Height</label>
+                    <div class="height-input">
+                    
+                    <input type="number" id="height" placeholder="Enter your height" step="any"/>
+                    <input type="number" id="inches" placeholder="Inches" step="any" style="display:none;"/>
+                     <select id="heightUnit" onchange="changeHeightUnit()">
+                        <option value="cm">cm</option>
+                        <option value="m">m</option>
+                        <option value="ft">ft+in</option>
+                        
+                     </select>
+                     </div>
+                    
+                    <button onclick="CalculateBMI()">Calculate BMI</button>
+                    <h3 id="result"></h3>
+                    </div>
+            </div>       
+            <!--right-->    
+            <div class="bmi-info">
+                <h2>BMI FORMULA</h2>
+                <p2>Weight(in kg)/ height(m)²</p2>
+                <h2>BMI Categories</h2>
+                <p>UNDERWEIGHT < 18.5 </p>
+                <p>NORMAL 18.5-24.9</p>
+                <p>OVERWEIGHT 30.0-39.9</p>
+                <p>SERVERELY OBESE >= 40.0</p>
+            </div>
+        </div>
+    <script src="{{ url_for('static', filename='js/bmi.js') }}"></script>
+    </body>
+</html>
