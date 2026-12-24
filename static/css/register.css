@@ -1,0 +1,209 @@
+
+/* Basic styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0B1215;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Main container */
+.main-container {
+    display: flex;
+    width: 90%;
+    margin: 50px auto;
+    background-color: darkslategray;
+    border-radius: 15px;
+}
+
+/* Left section */
+.welcome {
+    width: 50%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.welcome h1 {
+    color: turquoise;
+    font-size: 32px;
+}
+
+.welcome h2 {
+    color: lightseagreen;
+}
+
+.welcome p {
+    color: gainsboro;
+    line-height: 1.7;
+}
+
+/* Right registration section */
+.register-box {
+    width: 50%;
+    padding: 40px;
+    background-color: #1B3032;
+    border-radius: 0 15px 15px 0;
+}
+
+.register-box h1 {
+    color: turquoise;
+}
+
+.register-box p {
+    color: lightgray;
+}
+
+/* Labels */
+label {
+    display: block;
+    color: turquoise;
+    margin-bottom: 8px;
+}
+
+/* Input fields */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    background-color: #203437;
+    color: white;
+    border: 1px solid turquoise;
+    border-radius: 6px;
+}
+
+/* Register button */
+button {
+    width: 100%;
+    background-color: teal;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: lightseagreen;
+}
+
+/* Login link */
+.login-text {
+    margin-top: 20px;
+}
+
+a {
+    color: turquoise;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Success/error message */
+#message {
+    margin-top: 15px;
+}
+
+
+/* ==============================
+   COMFORT MODE - TAKECARE
+================================ */
+
+/* Comfort Mode Button */
+.comfort-btn {
+    background-color: lightseagreen;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.comfort-btn:hover {
+    background-color: teal;
+}
+
+/* Main Comfort Mode */
+body.comfort-mode {
+    font-size: 20px;
+    line-height: 1.8;
+    letter-spacing: 0.5px;
+}
+
+/* Headings */
+body.comfort-mode h1 {
+    font-size: 36px;
+}
+
+body.comfort-mode h2 {
+    font-size: 30px;
+}
+
+body.comfort-mode h3 {
+    font-size: 25px;
+}
+
+/* Paragraphs and links */
+body.comfort-mode p,
+body.comfort-mode a,
+body.comfort-mode label,
+body.comfort-mode li {
+    font-size: 20px;
+}
+
+/* Buttons */
+body.comfort-mode button {
+    font-size: 19px;
+    padding: 14px 22px;
+    min-height: 48px;
+}
+
+/* Input fields */
+body.comfort-mode input,
+body.comfort-mode select,
+body.comfort-mode textarea {
+    font-size: 19px;
+    padding: 13px;
+    min-height: 45px;
+}
+
+/* Cards */
+body.comfort-mode .card {
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+/* Navbar links */
+body.comfort-mode .navbar a {
+    font-size: 19px;
+}
+
+/* Comfort Mode active button */
+body.comfort-mode .comfort-btn {
+    background-color: #164e4a;
+    color: white;
+}
+
+
+/* Mobile screen */
+@media (max-width: 700px) {
+    .main-container {
+        flex-direction: column;
+    }
+
+    .welcome, .register-box {
+        width: 100%;
+        padding: 25px;
+    }
+}
